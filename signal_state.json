@@ -153,17 +153,17 @@
   },
   "last_run": 1756499592,
   "BTC": {
-    "prev_rsi": 53.427488216408186,
+    "prev_rsi": 48.420352510808826,
     "last_side": "SELL",
     "last_side_ts": 1797984286
   },
   "ETH": {
-    "prev_rsi": 45.86563307493544,
+    "prev_rsi": 49.93678887484204,
     "last_side": "SELL",
     "last_side_ts": 1797530355
   },
   "SOL": {
-    "prev_rsi": 53.03030303030301,
+    "prev_rsi": 67.39130434782541,
     "last_side": "BUY",
     "last_side_ts": 1797787611
   },
@@ -181,12 +181,12 @@
     "last_side_ts": 1797775240
   },
   "SUI": {
-    "prev_rsi": 75.5555555555561,
+    "prev_rsi": 100.0,
     "last_side": "SELL",
     "last_side_ts": 1797530358
   },
   "ADA": {
-    "prev_rsi": 55.20833333333297,
+    "prev_rsi": 50.81967213114835,
     "last_side": "SELL",
     "last_side_ts": 1797984290
   },
@@ -196,12 +196,12 @@
     "last_side_ts": 1796520191
   },
   "HBAR": {
-    "prev_rsi": 0.0,
+    "prev_rsi": 50.0,
     "last_side": "SELL",
     "last_side_ts": 1797984291
   },
   "XRP": {
-    "prev_rsi": 55.93220338983089,
+    "prev_rsi": 42.10526315789397,
     "last_side": "SELL",
     "last_side_ts": 1797549415
   },
