@@ -1,17 +1,17 @@
-📊 Signal Snapshot — 2026-12-29 16:09 UTC
+📊 Signal Snapshot — 2026-12-29 20:16 UTC
 Basis: USD • Intervalle: 5m/15m •
 Quellen: BinanceUS → Bybit → OKX
-🟡 BTC: $48,107.4200 • 5m -0.14% • 15m -0.45% • ATR% 0.08 • RSI 17 — HOLD
-🟡 ETH: $1,540.8700 • 5m -0.13% • 15m -0.38% • ATR% 0.08 • RSI 20 — HOLD
-🟡 SOL: $59.4700 • 5m -0.08% • 15m -0.40% • ATR% 0.08 • RSI 17 — HOLD
-🟡 AVAX: $5.5410 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
+🟡 BTC: $47,952.0100 • 5m +0.01% • 15m +0.23% • ATR% 0.07 • RSI 65 — HOLD
+🟡 ETH: $1,534.3100 • 5m +0.01% • 15m +0.24% • ATR% 0.07 • RSI 67 — HOLD
+🟡 SOL: $59.0100 • 5m +0.03% • 15m +0.17% • ATR% 0.04 • RSI 66 — HOLD
+🟡 AVAX: $5.4980 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
 🟡 RNDR: $4.8180 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
-🔴 FET: $0.0726 • 5m -0.95% • 15m +0.00% • ATR% 0.14 • RSI 50 — SELL
-🟡 FET: Datenfehler — HOLD
-🟡 SUI: $0.5505 • 5m -0.18% • 15m -0.05% • ATR% 0.02 • RSI 41 — HOLD
-🟡 ADA: $0.1221 • 5m -0.20% • 15m -0.54% • ATR% 0.07 • RSI 20 — HOLD
-🟡 DOT: $0.5190 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
-🟡 HBAR: $0.0450 • 5m -0.07% • 15m -0.40% • ATR% 0.06 • RSI 15 — HOLD
-🟡 XRP: $0.7483 • 5m -0.08% • 15m -0.35% • ATR% 0.06 • RSI 14 — HOLD
+🟡 FET: $0.0724 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
+🟡 SUI: $0.5471 • 5m +0.00% • 15m +0.09% • ATR% 0.02 • RSI 86 — HOLD
+🟢 ADA: $0.1226 • 5m +0.12% • 15m +0.41% • ATR% 0.07 • RSI 76 — BUY
+🟡 ADA: Datenfehler — HOLD
+🟡 DOT: $0.5140 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
+🟡 HBAR: $0.0449 • 5m +0.00% • 15m +0.42% • ATR% 0.10 • RSI 73 — HOLD
+🟡 XRP: $0.7494 • 5m +0.04% • 15m +0.23% • ATR% 0.05 • RSI 72 — HOLD
 🟡 SEI: $0.0298 • 5m +0.00% • 15m +0.00% • ATR% 0.00 • RSI 100 — HOLD
 🟡 KAS: Datenfehler — HOLD
